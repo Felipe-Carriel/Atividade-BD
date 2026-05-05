@@ -1,1 +1,0 @@
-# mongodb-jupyter-template
